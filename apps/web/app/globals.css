@@ -1,0 +1,147 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #f5f7fb;
+  --foreground: #172033;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #14213d;
+  color: white;
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 25px 16px;
+}
+
+.main-content {
+  margin-left: 250px;
+  min-height: 100vh;
+  padding: 28px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  margin: 5px 0;
+  border-radius: 8px;
+  color: #cbd5e1;
+  background: transparent;
+  text-align: left;
+}
+
+.nav-item:hover, .nav-item.active {
+  background: #263b60;
+  color: white;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+  border: 0;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+}
+
+.form-input:focus {
+  border-color: #2563eb;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th, .data-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 14px;
+}
+
+.data-table th {
+  color: #64748b;
+  font-weight: 600;
+  background: #f8fafc;
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: #dcfce7;
+  color: #15803d;
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 72px;
+    padding: 20px 8px;
+  }
+
+  .sidebar .nav-label, .sidebar .brand-name {
+    display: none;
+  }
+
+  .nav-item {
+    justify-content: center;
+  }
+
+  .main-content {
+    margin-left: 72px;
+    padding: 16px;
+  }
+}
